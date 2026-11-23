@@ -44,7 +44,7 @@ Source of truth is `brand/meelte-brand.json`. Never restate brand values from me
 
 - Orange and purple must read as the dominant pair in any creative.
 - Typography: Poppins / Manrope / Plus Jakarta Sans, bold geometric sans only. Headline ≤ 6 words, supporting ≤ 14, CTA ≤ 4.
-- Illustration: polished 2D flat vector, subtle gradients, minimal outlines, soft shadows, rounded friendly characters. Never photorealism, 3D, or stock photography unless explicitly requested.
+- Illustration: polished 2D flat vector, subtle gradients, minimal outlines, soft shadows, rounded friendly characters. Strictly 2D flat vector only — never photorealism, realistic photography, 3D, or stock photography under any circumstances, even if requested in a prompt. Matches canonical style reference `brand/references/canonical-style-example.jpg`.
 - Logo: use the supplied asset only. Never fabricate, trace, or generate it. If no asset, reserve the zone and mark `logo pending`.
 - Formats: 1:1 (1080×1080), 4:5 (1080×1350), 16:9 (1920×1080), 9:16 (1080×1920).
 

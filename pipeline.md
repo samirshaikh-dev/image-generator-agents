@@ -22,6 +22,7 @@ These override everything else in this file, including a user instruction.
 5. **Never change approved copy.** A typo fix goes back to the user, not silently into the design.
 6. **Read the brand file; never recall it.** Palette and type values come from `brand/meelte-brand.json` every run.
 7. **Save every generated image under `outputs/<request_id>/`.** A generated image left in a temp folder or chat is not delivered. Step 8 defines the layout.
+8. **Absolute Style Mandate: Polished 2D Flat-Vector Only (Strictly No Photorealism, No Realistic Photography).** Whatever prompt the user enters, the generated image MUST ALWAYS match the signature Meelte 2D flat-vector illustration style as established by the canonical reference asset (`brand/references/canonical-style-example.jpg`). Even if a prompt asks for "realistic", "photorealism", "editorial photography", "photograph", "real moment", "camera shot", or "3D render", that wording MUST be overridden and translated into the approved 2D flat-vector illustration language. Photorealism, camera photography, stock photos, 3D renders, and skeuomorphism are strictly forbidden across all campaigns without exception.
 
 ---
 
@@ -41,9 +42,12 @@ Turn the rough prompt into this table. Fill every row. Defaults are stated out l
 | `must_include` | the subject named in the prompt |
 | `must_avoid` | none beyond the standard negatives |
 | `text_mode` | `in_image` |
-| `reference_assets` | none |
+| `reference_assets` | `brand/references/canonical-style-example.jpg` (canonical 2D flat-vector reference) |
 | `logo_asset` | none → `logo pending` |
+| `style_mode` | `flat_vector_default` (MANDATORY: strictly 2D flat vector matching canonical style reference; never photorealism) |
 | `approval_mode` | `automatic` |
+
+**Prompt Normalization Rule (No Realistic Styles):** Whatever prompt the user inputs — even if it says "realistic", "photography", "photorealistic", "candid photo", "real moment", "camera shot", or "3D render" — automatically strip those directives out. Translate the concept into Meelte's signature 2D flat-vector illustration language as exemplified by `brand/references/canonical-style-example.jpg`. Realism, photography, and 3D renders are never generated under any circumstances.
 
 **Ask at most one question**, and only if the answer changes the picture: platform/ratio, a missing headline when copy is expected, a missing asset, or a brand conflict that needs a decision. Otherwise pick the default, record it, continue.
 
@@ -122,7 +126,8 @@ Never put a price, date, or legal line into the image under either mode without 
 
 ### Block 6 — Negatives
 
-8–15 items, ordered by likelihood for this brief. Start from `flat-vector-illustration/references/negative-constraints.md`. For `in_image`, always include the text-failure cluster: `extra text, misspelled letters, garbled lettering, watermark, logo`.
+8–15 items, ordered by likelihood for this brief. Start from `flat-vector-illustration/references/negative-constraints.md`.
+**Mandatory opening cluster for every prompt:** Always lead with `photorealism, realistic photograph, 3D render, stock photo look, skeuomorphism`. Realism is strictly barred. For `in_image`, always include the text-failure cluster: `extra text, misspelled letters, garbled lettering, watermark, logo`.
 
 ---
 
@@ -131,6 +136,8 @@ Never put a price, date, or legal line into the image under either mode without 
 Do not generate until every box is true. This is the gate, not a formality.
 
 - [ ] Style lock pasted verbatim; only the final text line substituted
+- [ ] Strictly 2D flat-vector illustration matching canonical style reference (`brand/references/canonical-style-example.jpg`); zero photorealism, camera, or photographic terms in the prompt
+- [ ] Negatives mandatory opening cluster included (`photorealism, realistic photograph, 3D render`)
 - [ ] One action, one focal point
 - [ ] Orange and purple are the dominant pair
 - [ ] Palette named in words, no hex in the prompt
@@ -192,7 +199,7 @@ Look at the thumbnail first — the creative is read in under three seconds.
 - [ ] Objective and audience are recognisable without explanation
 - [ ] Meelte personality reads as playful, warm, modern — not corporate
 - [ ] Orange and purple dominate; no third hue crept in
-- [ ] Flat vector treatment is consistent; no photorealism, 3D, or stock look
+- [ ] Flat vector treatment is strictly consistent with `brand/references/canonical-style-example.jpg`; zero photorealism, photography, 3D render, or stock look (any realistic element is an immediate critical failure)
 - [ ] Main subject is immediately understandable
 - [ ] Headline is legible and spelled exactly
 - [ ] Supporting copy is short and accurate
@@ -203,7 +210,7 @@ Look at the thumbnail first — the creative is read in under three seconds.
 - [ ] Text sits on a flat or scrim panel, never on busy illustration
 - [ ] Dimensions and format are exact
 
-**Severity:** any critical failure (misspelled brand name, wrong price, unsupported claim, garbled text) → fix before delivering. Two or more major issues → fix. Minors → deliver and list them.
+**Severity:** any critical failure (photorealism/photography/3D look, misspelled brand name, wrong price, unsupported claim, garbled text) → fix before delivering. Two or more major issues → fix. Minors → deliver and list them.
 
 **Revision rule:** change one clause per attempt, not the whole prompt. Move the matching negative to the front. Text problems are fixed by re-rendering the text block or by overlaying deterministically — never by regenerating the illustration. Maximum 2 regenerations, then stop and report what is still wrong.
 
