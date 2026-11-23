@@ -1,0 +1,44 @@
+{
+  "request_id": "MEE-2026-0011",
+  "campaign_name": "Cover Image - Customer & Shopkeeper Connection",
+  "objective": "Create a 16:9 cover illustration of an authentic, friendly interaction between a customer holding a smartphone and a shopkeeper across the counter inside an Indian neighbourhood shop, aligned to Meelte's signature 2D flat-vector illustration style.",
+  "target_audience": "Local neighbourhood shoppers, small retail and kirana shop owners, and community members",
+  "platform": "Website / Editorial Cover Banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "target_pixels": [1920, 1080],
+  "safe_margin_pct": 5,
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "friendly customer holding a smartphone across the counter",
+    "approachable local Indian shopkeeper smiling warmly across the counter",
+    "wooden shop counter with simplified product jars and spice pouches",
+    "arched wooden display shelves and potted plant in background",
+    "canonical Meelte dominant pair: warm orange and deep purple",
+    "soft lavender background with clean negative space",
+    "signature 2D flat-vector illustration with smooth outlines and subtle depth gradients",
+    "16:9 aspect ratio framing"
+  ],
+  "must_avoid": [
+    "photorealism, realistic photograph, stock photography",
+    "3D render, glossy reflections, skeuomorphism",
+    "visible text, letters, signage copy, fake app interface, screen typography",
+    "watermarks, logos",
+    "detailed anatomy, individual fingers, distorted hands",
+    "clutter, busy background",
+    "banned hues: cyan, teal, red, neon colors"
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "C:/Users/sufiy/.gemini/antigravity/brain/c5c0b6f8-6384-4e96-ae3b-35cdc4f4a52a/.user_uploaded/media_1795428818802_cde9a1a6.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending",
+  "style_mode": "flat_vector_default",
+  "style_override": false,
+  "revision_number": 2,
+  "approval_mode": "automatic",
+  "conflict_resolution": "User requested 'as style as other' with an uploaded reference image showing canonical Meelte 2D flat-vector illustration (warm orange kurta, purple accents, arched wooden shelves, potted plants, clean lavender background). Revision 2 reverts from photorealism to the canonical Meelte flat-vector style lock, preserving the customer-shopkeeper messaging interaction at the counter."
+}

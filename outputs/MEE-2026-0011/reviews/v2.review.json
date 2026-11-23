@@ -1,0 +1,31 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0011",
+    "reviewed_asset": "outputs/MEE-2026-0011/raw/banner-landscape-v2.jpg",
+    "prompt_version": "v2",
+    "overall_status": "pass",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 10,
+      "text_accuracy": 10,
+      "technical_quality": 10
+    },
+    "dimension_notes": {
+      "brand_compliance": "100% compliant with canonical Meelte brand system (`meelte-brand.json`) and identical in visual styling to the user's reference image (`media_1795428818802_cde9a1a6.jpg`). Primary brand pair warm orange (#FEA711) and deep purple (#743BAA) dominate against a serene lavender (#F4EFFD) background with dark charcoal vector outlines.",
+      "composition_quality": "16:9 panoramic landscape framing. Friendly customer in warm orange kurta and shopkeeper in deep purple vest interact across the central shop counter in the midground plane. Arched wooden shelves with spice jars and packages, plus a healthy potted plant in a purple pot, balance the scene with ample upper negative space.",
+      "message_clarity": "Instantly and warmly communicates local retail messaging, friendly service, and everyday digital neighborhood commerce in under three seconds.",
+      "illustration_quality": "Flawless 2D flat vector commercial execution: smooth outlines, clean simplified character proportions (1:5.5), expressive friendly smiles, subtle depth gradients, soft directional drop shadows, and zero 3D render/photorealistic artifacts.",
+      "text_accuracy": "100% compliant with overlay_after_generation mode: zero visible text, no garbled lettering, no fake app screenshots, and no unapproved logos.",
+      "technical_quality": "Native 1376x768 generation cleanly upscaled via HighQualityBicubic sampling to 1920x1080 (320.6 KB) and 1200x630 (152.2 KB), well within performance budgets."
+    },
+    "issues": [],
+    "revision_instructions": [],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "Exemplary brand compliance, perfect match with uploaded reference asset, and zero defects."
+    }
+  }
+}

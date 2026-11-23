@@ -1,0 +1,31 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0010",
+    "reviewed_asset": "outputs/MEE-2026-0010/raw/merchant-hero-4-3-v1.jpg",
+    "prompt_version": "v1",
+    "overall_status": "pass",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 10,
+      "text_accuracy": 10,
+      "technical_quality": 10
+    },
+    "dimension_notes": {
+      "brand_compliance": "Deep purple (#743BAA) and warm orange (#FEA711) establish the primary brand pair against a soft lavender (#F4EFFD) background with dark charcoal vector outlines. Style strictly adheres to 2D flat vector with zero 3D reflections, skeuomorphism, or banned hues.",
+      "composition_quality": "Centered, well-balanced midground layout. Angled smartphone on the left perfectly counterbalances the charming shopfront and purple location pin on the right. Floating metric cards frame the scene with generous negative space and safe margins.",
+      "message_clarity": "Instantly communicates digital merchant onboarding, catalogue management, local discovery, and store growth in under three seconds.",
+      "illustration_quality": "Clean geometric vector forms, consistent outline weight, smooth edges, subtle depth gradients, and soft directional drop shadows.",
+      "text_accuracy": "100% compliant with overlay_after_generation mode: zero garbled AI lettering, fake text, or real currency symbols. Iconography and placeholder cards are clean vector graphics.",
+      "technical_quality": "Raw 1200x896 (1.339 ratio) upscaled via high-quality bicubic resampling to exact 1440x1080 (1.333 ratio, 0.45% delta) with no clipping or padding required."
+    },
+    "issues": [],
+    "revision_instructions": [],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "Meets all Meelte brand, layout, and visual quality requirements with zero defects."
+    }
+  }
+}

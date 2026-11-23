@@ -1,0 +1,38 @@
+{
+  "final_deliverable": {
+    "request_id": "MEE-2026-0011",
+    "asset_reference": "outputs/MEE-2026-0011/final/MEE-2026-0011_banner-landscape_1920x1080_v2_final.jpg",
+    "web_cover_reference": "outputs/MEE-2026-0011/final/MEE-2026-0011_cover-web_1200x630_v2.jpg",
+    "file_format": "jpg",
+    "width": 1920,
+    "height": 1080,
+    "colour_profile": "sRGB",
+    "file_size_kb": 320.6,
+    "sha256": "55EA367B495E9E488F3518103E79EED300F7B245B146A63CD6D142D2E2D4813F",
+    "final_status": "delivered",
+    "revision_number": 2,
+    "campaign_name": "Cover Image - Customer & Shopkeeper Connection",
+    "platform": "Website / Editorial Cover Banner",
+    "format_id": "banner-landscape",
+    "aspect_ratio": "16:9",
+    "text_overlays": [],
+    "logo": {
+      "status": "pending",
+      "variant": null,
+      "note": "Overlay after generation mode; no logo baked in to preserve brand asset integrity."
+    },
+    "source_generation": "outputs/MEE-2026-0011/raw/banner-landscape-v2.jpg",
+    "host_artifact_source": "C:\\Users\\sufiy\\.gemini\\antigravity\\brain\\c5c0b6f8-6384-4e96-ae3b-35cdc4f4a52a\\meelte_indian_shop_vector_banner_1795428934231.jpg",
+    "prompt_version": "v2",
+    "style_lock_id": "meelte-flat-vector-v1",
+    "style_mode": "flat_vector_default",
+    "provider": "antigravity-image-generator",
+    "native_generation_pixels": [1376, 768],
+    "known_limitations": [
+      "Series consistency locked to Meelte 2D flat-vector illustration system and the user's uploaded reference image.",
+      "Exported at exact 1920x1080 landscape banner and 1200x630 web cover via HighQualityBicubic resampling.",
+      "Clean negative space preserved; zero baked-in text or logos (logo status: pending)."
+    ],
+    "delivered_at": "2026-11-23T15:46:22Z"
+  }
+}

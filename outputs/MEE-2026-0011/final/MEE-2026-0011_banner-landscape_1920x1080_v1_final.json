@@ -1,0 +1,37 @@
+{
+  "final_deliverable": {
+    "request_id": "MEE-2026-0011",
+    "asset_reference": "outputs/MEE-2026-0011/final/MEE-2026-0011_banner-landscape_1920x1080_v1_final.jpg",
+    "web_cover_reference": "outputs/MEE-2026-0011/final/MEE-2026-0011_cover-web_1200x630_v1.jpg",
+    "file_format": "jpg",
+    "width": 1920,
+    "height": 1080,
+    "colour_profile": "sRGB",
+    "file_size_kb": 596.6,
+    "sha256": "F6BD3E1E8FE5D5200F4468051CB739E60F6B411833A6BE2FDCC367A5D02DB8E9",
+    "final_status": "delivered",
+    "revision_number": 1,
+    "campaign_name": "Cover Image - Customer & Shopkeeper Connection",
+    "platform": "Website / Editorial Cover Banner",
+    "format_id": "banner-landscape",
+    "aspect_ratio": "16:9",
+    "text_overlays": [],
+    "logo": {
+      "status": "pending",
+      "variant": null,
+      "note": "User explicitly requested no visible text, no app screens, and no logos."
+    },
+    "source_generation": "outputs/MEE-2026-0011/raw/banner-landscape-v1.jpg",
+    "host_artifact_source": "C:\\Users\\sufiy\\.gemini\\antigravity\\brain\\c5c0b6f8-6384-4e96-ae3b-35cdc4f4a52a\\indian_shop_customer_interaction_1795428331026.jpg",
+    "prompt_version": "v1",
+    "style_mode": "photorealistic_editorial",
+    "provider": "antigravity-image-generator",
+    "native_generation_pixels": [1376, 768],
+    "known_limitations": [
+      "Explicit user override from Meelte 2D flat-vector brand default to photorealistic editorial lifestyle photography to depict a real moment between customer and shopkeeper.",
+      "Native generation was 1376x768; exported to canonical 1920x1080 landscape banner and 1200x630 web cover via HighQualityBicubic resampling.",
+      "No logo composited (logo_status: pending per user brief: 'no visible text, no app screens and no logos')."
+    ],
+    "delivered_at": "2026-11-23T15:38:05Z"
+  }
+}

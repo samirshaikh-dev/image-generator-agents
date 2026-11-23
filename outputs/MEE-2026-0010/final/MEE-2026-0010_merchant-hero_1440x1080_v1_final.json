@@ -1,0 +1,16 @@
+﻿{
+    "request_id":  "MEE-2026-0010",
+    "asset_reference":  "S:\\Office\\Meelte-Bengalore\\image-generator-agents\\outputs\\MEE-2026-0010\\final\\MEE-2026-0010_merchant-hero_1440x1080_v1_final.jpg",
+    "file_format":  "jpg",
+    "width":  1440,
+    "height":  1080,
+    "file_size_kb":  202,
+    "sha256":  "F4C4DC345DD29E5947ADA9747BEC5D50FDDBBA59F5D058BAB8FCBA2299918D27",
+    "revision_number":  1,
+    "source":  "S:\\Office\\Meelte-Bengalore\\image-generator-agents\\outputs\\MEE-2026-0010\\raw\\merchant-hero-4-3-v1.jpg",
+    "source_dimensions":  "1200x896",
+    "scale_factor":  1.2,
+    "padded":  false,
+    "pad_colour":  null,
+    "finished_at":  "2026-11-20T16:43:13.9259659Z"
+}

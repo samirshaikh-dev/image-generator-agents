@@ -1,0 +1,31 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0011",
+    "reviewed_asset": "outputs/MEE-2026-0011/raw/banner-landscape-v1.jpg",
+    "prompt_version": "v1",
+    "overall_status": "pass",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 10,
+      "text_accuracy": 10,
+      "technical_quality": 10
+    },
+    "dimension_notes": {
+      "brand_compliance": "User explicitly requested editorial lifestyle photography and photorealism ('show a real moment between a customer and a shopkeeper, not a fake app screenshot'). Tone is warm, community-centered, authentic, and modern. Perfectly aligns with Meelte's core brand promise to celebrate local business owners as the hero.",
+      "composition_quality": "16:9 panoramic landscape composition. Customer holding smartphone and shopkeeper smiling warmly across the counter occupy the central/midground focal zone. Shelves with everyday pantry products create a realistic retail background with soft atmospheric depth.",
+      "message_clarity": "Instantly communicates genuine customer-merchant messaging and local shop connection in under three seconds without needing text or synthetic overlays.",
+      "illustration_quality": "Photorealistic rendering with candid facial expressions, authentic smiles, natural lighting and believable hand anatomy. Completely free of cartoonish or 3D render artifacts.",
+      "text_accuracy": "100% compliant: zero visible text, zero signage lettering, no phone screen UI interfaces, no fake logos or watermarks.",
+      "technical_quality": "Native resolution generated at 1376x768 (16:9 ratio, 883.5 KB) and cleanly mastered via HighQualityBicubic sampling to standard 1920x1080 (and 1200x630 web cover) JPEG under 5 MB."
+    },
+    "issues": [],
+    "revision_instructions": [],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "All brief requirements, brand rules, negative constraints, and target specifications met with zero defects."
+    }
+  }
+}
