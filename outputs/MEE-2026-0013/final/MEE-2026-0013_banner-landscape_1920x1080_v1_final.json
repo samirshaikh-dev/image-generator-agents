@@ -1,0 +1,38 @@
+{
+  "final_deliverable": {
+    "request_id": "MEE-2026-0013",
+    "asset_reference": "outputs/MEE-2026-0013/final/MEE-2026-0013_banner-landscape_1920x1080_v1_final.jpg",
+    "web_cover_reference": "outputs/MEE-2026-0013/final/MEE-2026-0013_cover-web_1200x630_v1.jpg",
+    "file_format": "jpg",
+    "width": 1920,
+    "height": 1080,
+    "colour_profile": "sRGB",
+    "file_size_kb": 341.4,
+    "sha256": "8B10B50D3F2EE17A526E41F76747EF079B4921451034BC415D1F60427917799B",
+    "final_status": "delivered",
+    "revision_number": 1,
+    "campaign_name": "Cover Image - Shopkeeper Digitizing Menu",
+    "platform": "Website / OpenGraph Cover Banner",
+    "format_id": "banner-landscape",
+    "aspect_ratio": "16:9",
+    "text_overlays": [],
+    "logo": {
+      "status": "pending",
+      "variant": null,
+      "note": "Clean composition with zero baked-in logos; reserved for deterministic overlay if needed."
+    },
+    "source_generation": "outputs/MEE-2026-0013/raw/banner-landscape-v1.jpg",
+    "host_artifact_source": "C:\\Users\\sufiy\\.gemini\\antigravity\\brain\\c5c0b6f8-6384-4e96-ae3b-35cdc4f4a52a\\meelte_shopkeeper_menu_final_1796042112341.jpg",
+    "prompt_version": "v1",
+    "style_lock_id": "meelte-flat-vector-v1",
+    "style_mode": "flat_vector_default",
+    "provider": "antigravity-image-generator",
+    "native_generation_pixels": [1376, 768],
+    "known_limitations": [
+      "Per pipeline.md Rule 8 Absolute Style Mandate, photographic instructions were automatically normalized to Meelte's signature 2D flat-vector illustration identity matching brand/references/canonical-style-example.jpg.",
+      "Exported at exact 1920x1080 landscape banner and 1200x630 web cover via HighQualityBicubic resampling.",
+      "Clean negative space preserved; zero baked-in text, typography, or logos (logo status: pending)."
+    ],
+    "delivered_at": "2026-11-30T18:05:25Z"
+  }
+}

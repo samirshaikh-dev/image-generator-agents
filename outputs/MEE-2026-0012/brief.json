@@ -1,0 +1,41 @@
+{
+  "request_id": "MEE-2026-0012",
+  "campaign_name": "Cover Image - Friends in Neighbourhood Cafe",
+  "objective": "Portray an authentic, relatable social gathering among young Indian friends in a neighbourhood cafe sharing an invite on a smartphone across a wooden table, rendered in Meelte's signature 2D flat-vector illustration style.",
+  "target_audience": "Young Indian adults, community members, local retail and cafe patrons",
+  "platform": "Website / OpenGraph Cover Banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "target_pixels": [1920, 1080],
+  "safe_margin_pct": 5,
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "group of three young Indian friends gathered around a wooden table in a cozy neighbourhood cafe",
+    "one person holding up a smartphone showing an invite to friends smiling and reacting warmly",
+    "coffee cups on the wooden table, cafe window with soft ambient daylight, potted plant in background",
+    "canonical Meelte dominant pair: warm orange (#FEA711) and deep purple (#743BAA)",
+    "soft lavender (#F4EFFD) background with generous negative space",
+    "signature 2D flat-vector illustration with smooth outlines and subtle depth gradients",
+    "16:9 aspect ratio framing"
+  ],
+  "must_avoid": [
+    "photorealism, realistic photograph, stock photography, 3D render",
+    "visible text, letters, typography, fake app interface, floating coins, neon glow",
+    "watermarks, logos",
+    "distorted hands, detailed individual fingers",
+    "clutter, corporate stock look, oversaturation",
+    "banned hues: cyan, teal, red, neon colors"
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending",
+  "style_mode": "flat_vector_default",
+  "style_override": false,
+  "approval_mode": "automatic",
+  "conflict_resolution": "Per pipeline.md Rule 8 non-negotiable Absolute Style Mandate, photographic and photorealistic directives from incoming prompt were automatically stripped and normalized to Meelte's signature 2D flat-vector illustration style matching brand/references/canonical-style-example.jpg."
+}

@@ -1,0 +1,42 @@
+{
+  "request_id": "MEE-2026-0013",
+  "campaign_name": "Cover Image - Shopkeeper Digitizing Menu",
+  "objective": "Portray an authentic independent Indian shopkeeper behind their wooden counter holding a smartphone to photograph a menu or price list beside store goods, digitizing their shop catalogue in Meelte's signature 2D flat-vector illustration brand style.",
+  "target_audience": "Independent retail store owners, kirana shopkeepers, cafe owners, local business community",
+  "platform": "Website / OpenGraph Cover Banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "target_pixels": [1920, 1080],
+  "safe_margin_pct": 5,
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "independent Indian shopkeeper standing behind a wooden counter",
+    "holding a smartphone angled to photograph a printed menu or price list laid flat on the counter",
+    "simplified everyday store products (jars, spice pouches) and counter props",
+    "arched wooden display shelves and potted plant in the background",
+    "canonical Meelte dominant pair: warm orange (#FEA711) and deep purple (#743BAA)",
+    "soft lavender (#F4EFFD) background with clean negative space",
+    "signature 2D flat-vector illustration with smooth outlines and subtle depth gradients",
+    "16:9 aspect ratio framing"
+  ],
+  "must_avoid": [
+    "photorealism, realistic photograph, stock photography, 3D render",
+    "visible text, letters, typography, fake app interface, neon glow",
+    "watermarks, logos",
+    "distorted hands, detailed individual fingers",
+    "clutter, corporate stock look, oversaturation",
+    "banned hues: cyan, teal, red, neon colors"
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending",
+  "style_mode": "flat_vector_default",
+  "style_override": false,
+  "approval_mode": "automatic",
+  "conflict_resolution": "Per pipeline.md Rule 8 non-negotiable Absolute Style Mandate, photographic and photorealistic directives from incoming prompt were automatically stripped and normalized to Meelte's signature 2D flat-vector illustration style matching brand/references/canonical-style-example.jpg."
+}

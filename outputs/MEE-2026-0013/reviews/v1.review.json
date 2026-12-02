@@ -1,0 +1,31 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0013",
+    "reviewed_asset": "outputs/MEE-2026-0013/raw/banner-landscape-v1.jpg",
+    "prompt_version": "v1",
+    "overall_status": "pass",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 9,
+      "text_accuracy": 10,
+      "technical_quality": 10
+    },
+    "dimension_notes": {
+      "brand_compliance": "100% compliant with pipeline.md Rule 8 Absolute Style Mandate and canonical reference asset (brand/references/canonical-style-example.jpg). Strictly 2D flat-vector illustration with zero photorealism, stock photography, or 3D render artifacts. Warm orange (#FEA711) and deep purple (#743BAA) establish dominant brand hierarchy against soft lavender (#F4EFFD) and dark charcoal vector outlines.",
+      "composition_quality": "16:9 panoramic landscape framing. Independent Indian shopkeeper standing centrally behind the wooden counter in the midground plane (focal point at 50% width, 55% height). Arched wooden display shelves with neatly organized spice jars and a potted plant in a purple planter frame the background, with generous upper negative space for text-safe margins.",
+      "message_clarity": "Instantly and warmly communicates local store digitization, catalogue photography, and friendly shopkeeper onboarding in under three seconds.",
+      "illustration_quality": "Clean 2D vector shapes, smooth outlines, soft low-opacity directional shadows, clean depth planes, and friendly rounded character proportions (1:5.5). Minor note: Stylized finger lines on the hands rather than purely fingerless mittens, well within acceptable stylized vector conventions.",
+      "text_accuracy": "100% compliant with overlay_after_generation mode: zero visible letters, words, signage, fake UI buttons, watermarks, or logos. Menu sheet is rendered with clean abstract wireframe lines.",
+      "technical_quality": "Generated at native 1376x768 (16:9 ratio, 584.5 KB) and mastered via HighQualityBicubic sampling to standard 1920x1080 and 1200x630 JPEG under 5 MB."
+    },
+    "issues": [],
+    "revision_instructions": [],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "Meets all Meelte 2D flat-vector brand rules, matches reference aesthetic, and passes Visual QA."
+    }
+  }
+}

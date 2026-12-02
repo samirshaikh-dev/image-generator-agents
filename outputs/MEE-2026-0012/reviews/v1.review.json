@@ -1,0 +1,31 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0012",
+    "reviewed_asset": "outputs/MEE-2026-0012/raw/banner-landscape-v1.jpg",
+    "prompt_version": "v1",
+    "overall_status": "pass",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 10,
+      "text_accuracy": 10,
+      "technical_quality": 10
+    },
+    "dimension_notes": {
+      "brand_compliance": "100% compliant with pipeline.md Rule 8 Absolute Style Mandate and canonical reference asset (brand/references/canonical-style-example.jpg). Strictly 2D flat-vector illustration with zero photorealism or camera effects. Primary brand pair warm orange (#FEA711) and deep purple (#743BAA) establish dominant hierarchy against soft lavender (#F4EFFD) and dark charcoal outlines.",
+      "composition_quality": "16:9 panoramic landscape framing. Three young Indian friends seated around a central wooden table in the midground plane (focal point centered at ~52% height). Potted plant in a purple planter and cafe window balance background depth with generous upper negative space for text-safe margins.",
+      "message_clarity": "Instantly and warmly communicates social sharing, friendly cafe gathering, and digital invites without confusing clutter or corporate sterility.",
+      "illustration_quality": "Polished commercial 2D flat vector shapes, smooth outlines, soft single-direction drop shadows, clean depth planes, and friendly rounded character aesthetics.",
+      "text_accuracy": "100% compliant with overlay_after_generation mode: zero visible letters, words, signage, fake UI buttons, watermarks, or logos.",
+      "technical_quality": "Generated at native 1376x768 (16:9 ratio, 520.8 KB) and mastered via HighQualityBicubic sampling to standard 1920x1080 and 1200x630 JPEG under 5 MB."
+    },
+    "issues": [],
+    "revision_instructions": [],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "Exemplary adherence to Meelte 2D flat-vector illustration system, zero defects, passed on first generation."
+    }
+  }
+}
