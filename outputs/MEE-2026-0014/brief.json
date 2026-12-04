@@ -1,0 +1,42 @@
+{
+  "request_id": "MEE-2026-0014",
+  "campaign_name": "Cover Image - Indian Neighbourhood Street Discovery",
+  "objective": "Portray a lively, welcoming Indian neighbourhood street where a young adult walks past small independent shops while glancing at a smartphone with a curious smile, with a shopkeeper arranging goods and neighbours chatting nearby, rendered in Meelte's signature 2D flat-vector illustration style.",
+  "target_audience": "Local neighbourhood residents, young adults, and independent small-business owners",
+  "platform": "Website / OpenGraph Cover Banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "target_pixels": [1920, 1080],
+  "safe_margin_pct": 5,
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "young Indian adult walking past small independent shops glancing at a smartphone with a curious smile",
+    "shopkeeper arranging goods at a storefront in the background",
+    "two neighbours chatting nearby in simplified form",
+    "clean Indian neighbourhood street elements, arched shopfront, and potted plants",
+    "canonical Meelte dominant pair: warm orange (#FEA711) and deep purple (#743BAA)",
+    "soft lavender (#F4EFFD) sky and background negative space",
+    "signature 2D flat-vector illustration with minimal outlines and subtle depth gradients",
+    "16:9 aspect ratio framing"
+  ],
+  "must_avoid": [
+    "photorealism, realistic photograph, stock photo look, 3D render, skeuomorphism",
+    "floating graphics, text overlays, visible letters, signage copy, fake app interface",
+    "watermarks, logos",
+    "distorted hands, detailed individual fingers",
+    "neon glow, oversaturated colors, clutter, blurry",
+    "banned hues: cyan, teal, red"
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending",
+  "style_mode": "flat_vector_default",
+  "style_override": false,
+  "approval_mode": "automatic",
+  "conflict_resolution": "Per pipeline.md Rule 8 non-negotiable Absolute Style Mandate, photographic, shallow depth of field, and photorealistic directives from the incoming prompt were automatically stripped and normalized to Meelte's signature 2D flat-vector illustration style matching brand/references/canonical-style-example.jpg."
+}

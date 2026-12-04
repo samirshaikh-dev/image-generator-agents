@@ -1,0 +1,31 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0014",
+    "reviewed_asset": "outputs/MEE-2026-0014/raw/banner-landscape-v1.jpg",
+    "prompt_version": "v1",
+    "overall_status": "pass",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 9,
+      "text_accuracy": 10,
+      "technical_quality": 10
+    },
+    "dimension_notes": {
+      "brand_compliance": "100% compliant with pipeline.md Rule 8 Absolute Style Mandate and canonical reference asset (brand/references/canonical-style-example.jpg). Strictly 2D flat-vector illustration with zero photorealism, stock photography, or 3D render artifacts. Warm orange (#FEA711) and deep purple (#743BAA) establish dominant brand hierarchy against soft lavender (#F4EFFD) sky/walls and dark charcoal outlines.",
+      "composition_quality": "16:9 panoramic landscape framing. Young adult walking and glancing at a smartphone occupies the central foreground-midground focal point; arched storefront with shopkeeper arranging goods on the left and two chatting neighbours beside purple planters on the right create balanced three-plane depth with generous soft lavender negative space.",
+      "message_clarity": "Instantly communicates local neighbourhood discovery, everyday mobile connection, and friendly community commerce in under three seconds.",
+      "illustration_quality": "Clean 2D vector shapes, smooth outlines, soft low-opacity directional shadows, and friendly rounded character proportions. Minor note: stylized finger lines are visible on hands rather than purely fingerless mittens, which remains clean and consistent.",
+      "text_accuracy": "100% compliant with overlay_after_generation mode: zero visible text, no lettering, no signage copy, no floating graphics, no fake app screens, and no unapproved logos.",
+      "technical_quality": "Generated at native 16:9 resolution and mastered via HighQualityBicubic sampling to exact 1920x1080 and 1200x630 JPEG under 5 MB."
+    },
+    "issues": [],
+    "revision_instructions": [],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "Meets all Meelte 2D flat-vector brand rules, matches canonical style reference, and passes Visual QA."
+    }
+  }
+}
