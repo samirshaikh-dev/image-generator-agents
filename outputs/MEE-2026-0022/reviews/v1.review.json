@@ -1,0 +1,25 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0022",
+    "reviewed_asset": "outputs/MEE-2026-0022/raw/custom-4-3-v1.png",
+    "prompt_version": "v1",
+    "overall_status": "pass",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 10,
+      "text_accuracy": 10,
+      "technical_quality": 10
+    },
+    "dimension_notes": {
+      "brand_compliance": "Exact Meelte five-token palette (warm orange, deep purple, soft lavender, dark charcoal, white) with orange and purple dominant. Strictly 2D flat-vector style matching canonical reference; zero 3D, glassmorphism, or photorealism.",
+      "composition_quality": "4:3 landscape layout with >6% safe margins on all four sides, centered three-card hierarchy with tallest card in the middle, generous soft lavender negative space, and no edge clipping.",
+      "message_clarity": "Three tiered plan cards with shop, megaphone, and growth arrow icons, star badge, location pin, and checkmark/calendar/shopping bag badges communicate transparent options clearly without prices.",
+      "illustration_quality": "Crisp vector outlines, clean geometric shapes, subtle single-direction gradients, zero clutter.",
+      "text_accuracy": "No readable text, no numbers, no currency symbols, no price tags, no logos, and no people as requested.",
+      "technical_quality": "Source generated at 1152x864 (exact 4:3); exported deterministically in finishing to 1600x1200."
+    },
+    "issues": []
+  }
+}

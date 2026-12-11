@@ -1,0 +1,48 @@
+{
+  "request_id": "MEE-2026-0021",
+  "objective": "Illustrate a two-path step-by-step guide concept (shopper smartphone and local shopfront with striped awning) connected by three step nodes along a dotted path, for the Guide page (no text, no people, no logos).",
+  "audience": "shoppers and local shop owners",
+  "platform": "Web / Guide page hero illustration",
+  "format_id": "custom-4-3",
+  "derived_from_format": "ig-square (6% safe margin)",
+  "aspect_ratio": "4:3",
+  "pixels": [1600, 1200],
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "smartphone showing a simple checklist card (shopper path)",
+    "simplified local shopfront with striped awning (shop path)",
+    "three step nodes connected by a dotted path",
+    "location pin, shopping bag, and checkmark icons",
+    "plain soft lavender background with generous negative space"
+  ],
+  "must_avoid": [
+    "photorealism",
+    "realistic photography",
+    "3D render",
+    "glassmorphism",
+    "neumorphism",
+    "skeuomorphism",
+    "readable text",
+    "letters",
+    "logos",
+    "watermarks",
+    "dark background",
+    "clutter",
+    "people",
+    "hands"
+  ],
+  "normalization_overrides": [
+    "Stripped '3D-style', 'glassmorphism', 'soft neumorphism', 'frosted-glass', 'embossed', 'translucent floating cards', 'glowing', and hex '#6f3fb5' per pipeline.md §0 Rule 8 & §4 Block 4 (strictly 2D flat-vector only using Meelte's five colour tokens in words)."
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending (explicitly omitted per request)",
+  "style_mode": "flat_vector_default",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "approval_mode": "automatic"
+}

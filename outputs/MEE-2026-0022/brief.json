@@ -1,0 +1,49 @@
+{
+  "request_id": "MEE-2026-0022",
+  "objective": "Illustrate three tiered plan cards (tallest in the middle with a star badge and location pin above) with shop, megaphone, and growth arrow icons and blank placeholder lines for the Plans and Pricing page (no text, no numbers, no prices, no people, no logos).",
+  "audience": "local shop owners evaluating Meelte plans",
+  "platform": "Web / Plans & Pricing page hero illustration",
+  "format_id": "custom-4-3",
+  "derived_from_format": "ig-square (6% safe margin)",
+  "aspect_ratio": "4:3",
+  "pixels": [1600, 1200],
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "three tiered plan cards with the tallest card in the middle",
+    "small star badge on the middle card and location pin above",
+    "shop, megaphone, and rising growth arrow icons with blank placeholder lines",
+    "small checkmark, calendar, and shopping bag icon badges",
+    "plain soft lavender background with generous negative space"
+  ],
+  "must_avoid": [
+    "photorealism",
+    "realistic photography",
+    "3D render",
+    "glassmorphism",
+    "neumorphism",
+    "skeuomorphism",
+    "readable text",
+    "numbers",
+    "currency symbols",
+    "price tags",
+    "logos",
+    "watermarks",
+    "dark background",
+    "clutter",
+    "people"
+  ],
+  "normalization_overrides": [
+    "Stripped 'glassmorphism', 'soft neumorphism', 'frosted-glass', 'embossed', 'translucent floating chips', 'glow', 'glowing', and hex '#6f3fb5' per pipeline.md §0 Rule 8 & §4 Block 4 (strictly 2D flat-vector only using Meelte's five colour tokens in words)."
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending (explicitly omitted per request)",
+  "style_mode": "flat_vector_default",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "approval_mode": "automatic"
+}

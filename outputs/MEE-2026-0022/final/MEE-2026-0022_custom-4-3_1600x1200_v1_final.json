@@ -1,0 +1,14 @@
+{
+  "request_id": "MEE-2026-0022",
+  "format_id": "custom-4-3",
+  "aspect_ratio": "4:3",
+  "dimensions": { "width": 1600, "height": 1200 },
+  "format": "png",
+  "prompt_version": "v1",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "model": "gemini-3.1-flash-image",
+  "qa_verdict": "pass",
+  "logo_status": "pending (explicitly omitted per request)",
+  "source_raw_asset": "outputs/MEE-2026-0022/raw/custom-4-3-v1.png",
+  "final_asset": "outputs/MEE-2026-0022/final/MEE-2026-0022_custom-4-3_1600x1200_v1_final.png"
+}
