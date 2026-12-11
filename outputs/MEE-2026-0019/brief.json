@@ -1,0 +1,44 @@
+{
+  "request_id": "MEE-2026-0019",
+  "objective": "Illustrate a cafe owner's simplified hands holding a smartphone over a blank menu card on an Indian cafe table with a coffee cup and notebook nearby (no text, no logos).",
+  "audience": "local cafe and small-business owners",
+  "platform": "Web / OpenGraph landscape banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "pixels": [1920, 1080],
+  "target_specs_note": "User requested 16:9 (1200x630 OpenGraph recommended, JPG/PNG/WEBP under 5 MB); generated at native 16:9 banner-landscape.",
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "cafe owner's simplified hands holding a smartphone over a menu card",
+    "coffee cup and notebook nearby on a clean cafe table",
+    "warm atmosphere using Meelte orange and purple palette"
+  ],
+  "must_avoid": [
+    "photorealism",
+    "realistic photography",
+    "3D render",
+    "floating graphics",
+    "text overlays",
+    "logos",
+    "watermarks",
+    "fake app interface",
+    "distorted fingers",
+    "extra fingers",
+    "neon glow",
+    "cluttered table"
+  ],
+  "normalization_overrides": [
+    "Stripped 'Editorial close-up lifestyle photography', 'in warm morning daylight', 'to take a clear photo', 'photorealistic', and negative 'cartoon' per pipeline.md §0 Rule 8 & §1 Prompt Normalization Rule (strictly 2D flat-vector only)."
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending (explicitly omitted per request)",
+  "style_mode": "flat_vector_default",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "approval_mode": "automatic"
+}

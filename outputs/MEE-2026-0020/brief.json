@@ -1,0 +1,44 @@
+{
+  "request_id": "MEE-2026-0020",
+  "objective": "Illustrate an Indian event organiser smiling and checking in four arriving guests for a weekend workshop inside a welcoming community studio (no text, no logos).",
+  "audience": "local community members and workshop organisers",
+  "platform": "Web / OpenGraph landscape banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "pixels": [1920, 1080],
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "event organiser smiling and checking in four arriving guests for a weekend workshop",
+    "bright welcoming Indian community hall or studio setting",
+    "casual everyday clothing",
+    "warm atmosphere using Meelte orange and purple palette"
+  ],
+  "must_avoid": [
+    "photorealism",
+    "realistic photography",
+    "3D render",
+    "floating graphics",
+    "text overlays",
+    "logos",
+    "watermarks",
+    "fake app interface",
+    "distorted faces",
+    "extra limbs",
+    "neon glow",
+    "huge stadium crowd"
+  ],
+  "normalization_overrides": [
+    "Stripped 'Editorial lifestyle photography', 'warm natural window light', 'photorealistic', 'candid documentary style', and negative 'cartoon' per pipeline.md §0 Rule 8 & §1 Prompt Normalization Rule (strictly 2D flat-vector only)."
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending (explicitly omitted per request)",
+  "style_mode": "flat_vector_default",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "approval_mode": "automatic"
+}

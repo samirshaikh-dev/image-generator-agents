@@ -1,0 +1,14 @@
+{
+  "request_id": "MEE-2026-0017",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "dimensions": { "width": 1920, "height": 1080 },
+  "format": "png",
+  "prompt_version": "v1",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "model": "gemini-3.1-flash-image",
+  "qa_verdict": "pass_with_notes",
+  "logo_status": "pending (explicitly omitted per request)",
+  "source_raw_asset": "outputs/MEE-2026-0017/raw/banner-landscape-v1.png",
+  "final_asset": "outputs/MEE-2026-0017/final/MEE-2026-0017_banner-landscape_1920x1080_v1_final.png"
+}

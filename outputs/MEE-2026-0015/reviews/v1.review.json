@@ -1,0 +1,25 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0015",
+    "reviewed_asset": "outputs/MEE-2026-0015/raw/banner-landscape-v1.png",
+    "prompt_version": "v1",
+    "overall_status": "pass",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 9,
+      "text_accuracy": 10,
+      "technical_quality": 9
+    },
+    "dimension_notes": {
+      "brand_compliance": "Orange and purple dominate clearly; soft lavender background, charcoal outlines, and white accents strictly match Meelte tokens. 2D flat-vector style matches canonical reference with zero photorealism.",
+      "composition_quality": "16:9 landscape layout with centered focal point, three clean depth planes, generous negative space, and no edge clipping.",
+      "message_clarity": "Two friendly young Indian adults at an outdoor tea stall planning on a smartphone reads immediately in under 3 seconds.",
+      "illustration_quality": "Clean vector edges, consistent faces, natural simplified hands, uncluttered shopfront and tree background.",
+      "text_accuracy": "No text, no lettering, no floating graphics, no logos as requested.",
+      "technical_quality": "Source generated at 1376x768; upscaled deterministically in finishing to exact 1920x1080 banner-landscape dimensions."
+    },
+    "issues": []
+  }
+}

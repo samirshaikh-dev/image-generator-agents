@@ -1,0 +1,35 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0016",
+    "reviewed_asset": "outputs/MEE-2026-0016/raw/banner-landscape-v1.png",
+    "prompt_version": "v1",
+    "overall_status": "pass_with_notes",
+    "scores": {
+      "brand_compliance": 9,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 9,
+      "text_accuracy": 10,
+      "technical_quality": 9
+    },
+    "dimension_notes": {
+      "brand_compliance": "Orange and purple dominate clearly; soft lavender background, charcoal outlines, and white shirts match Meelte tokens. Strictly 2D flat-vector style with zero photorealism. Minor: right-side tree has a muted green tint.",
+      "composition_quality": "16:9 landscape layout with centered focal point, three clean depth planes, generous negative space, and no edge clipping.",
+      "message_clarity": "Two smiling Indian residents looking at a smartphone outside a cafe and small shops reads immediately.",
+      "illustration_quality": "Clean vector edges, expressive faces, natural simplified hands, uncluttered street background.",
+      "text_accuracy": "No text, no lettering, no floating graphics, no logos as requested.",
+      "technical_quality": "Source generated at 1344x756 (16:9); upscaled deterministically in finishing to exact 1920x1080 banner-landscape dimensions."
+    },
+    "issues": [
+      {
+        "id": "Q1",
+        "dimension": "brand_compliance",
+        "severity": "minor",
+        "description": "Right-side background tree uses a muted sage-green fill instead of lavender/purple.",
+        "location": "background right",
+        "fix_type": "accept",
+        "owner": null
+      }
+    ]
+  }
+}

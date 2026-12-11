@@ -1,0 +1,43 @@
+{
+  "request_id": "MEE-2026-0016",
+  "objective": "Illustrate two Indian neighbourhood residents smiling as they look at a smartphone together near an independent cafe and small shops (no text, no logos).",
+  "audience": "local residents and neighbourhood community",
+  "platform": "Web / OpenGraph landscape banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "pixels": [1920, 1080],
+  "target_specs_note": "User requested 16:9 (1200x630 OpenGraph recommended, JPG/PNG/WEBP under 5 MB); generated at native 16:9 banner-landscape.",
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "two Indian neighbourhood residents smiling together looking at a smartphone",
+    "independent cafe and small shops in simplified background",
+    "warm late-afternoon atmosphere using Meelte orange and purple palette"
+  ],
+  "must_avoid": [
+    "photorealism",
+    "realistic photography",
+    "3D render",
+    "floating graphics",
+    "text overlays",
+    "logos",
+    "watermarks",
+    "fake app interface",
+    "distorted hands",
+    "neon glow",
+    "generic corporate stock look"
+  ],
+  "normalization_overrides": [
+    "Stripped 'Editorial lifestyle photography', 'warm natural sunlight', 'authentic everyday street textures', 'shallow depth of field', 'photorealistic', 'cinematic', and negative 'cartoon' per pipeline.md §0 Rule 8 & §1 Prompt Normalization Rule (strictly 2D flat-vector only)."
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending (explicitly omitted per request)",
+  "style_mode": "flat_vector_default",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "approval_mode": "automatic"
+}

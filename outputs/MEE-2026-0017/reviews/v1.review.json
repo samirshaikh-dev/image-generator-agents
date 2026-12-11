@@ -1,0 +1,35 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0017",
+    "reviewed_asset": "outputs/MEE-2026-0017/raw/banner-landscape-v1.png",
+    "prompt_version": "v1",
+    "overall_status": "pass_with_notes",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 9,
+      "message_clarity": 10,
+      "illustration_quality": 9,
+      "text_accuracy": 10,
+      "technical_quality": 9
+    },
+    "dimension_notes": {
+      "brand_compliance": "Exact Meelte palette: warm orange and deep purple dominate, soft lavender courtyard background, dark charcoal outlines, white sketchbooks and accents. Strictly 2D flat-vector style with zero photorealism.",
+      "composition_quality": "16:9 landscape layout with centered focal point, clean upper 30% band and side margins, nothing clipped. Minor: bottom margin beneath front table legs is ~5% rather than 15%, still clearing the 4% safe margin.",
+      "message_clarity": "Four smiling young adults around a workshop table with sketchbooks and craft supplies in a community courtyard reads immediately.",
+      "illustration_quality": "Clean vector edges, expressive faces, natural simplified hands, uncluttered arched courtyard background.",
+      "text_accuracy": "No text, no lettering, no floating graphics, no logos as requested.",
+      "technical_quality": "Source generated at 1344x756 (16:9); upscaled deterministically in finishing to exact 1920x1080 banner-landscape dimensions."
+    },
+    "issues": [
+      {
+        "id": "Q1",
+        "dimension": "composition_quality",
+        "severity": "minor",
+        "description": "Bottom margin beneath the front table legs and shoes is ~5% rather than a full 15% lower band (still clears the 4% safe margin; no footer text or logo is needed).",
+        "location": "bottom edge",
+        "fix_type": "accept",
+        "owner": null
+      }
+    ]
+  }
+}

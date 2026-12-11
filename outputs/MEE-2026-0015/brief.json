@@ -1,0 +1,44 @@
+{
+  "request_id": "MEE-2026-0015",
+  "objective": "Illustrate two young Indian adults at an outdoor neighbourhood tea stall/cafe planning a local outing together using a smartphone (no text, no logos).",
+  "audience": "local consumers and neighbourhood community",
+  "platform": "Web / OpenGraph landscape banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "pixels": [1920, 1080],
+  "target_specs_note": "User requested 16:9 (1200x630 OpenGraph recommended, JPG/PNG/WEBP under 5 MB); generated at native 16:9 banner-landscape.",
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "two young Indian adults sitting together at an outdoor neighbourhood tea stall or cafe",
+    "one holding a smartphone with warm friendly expression planning a local outing",
+    "simplified background of nearby shops and trees",
+    "warm late-afternoon atmosphere using Meelte orange and purple palette"
+  ],
+  "must_avoid": [
+    "photorealism",
+    "realistic photography",
+    "3D render",
+    "floating graphics",
+    "text overlays",
+    "logos",
+    "watermarks",
+    "fake app interface",
+    "distorted hands",
+    "neon glow",
+    "generic corporate stock look"
+  ],
+  "normalization_overrides": [
+    "Stripped 'Editorial lifestyle photography', 'shallow depth of field', 'photorealistic', 'cinematic', and negative 'cartoon' per pipeline.md §0 Rule 8 & §1 Prompt Normalization Rule (strictly 2D flat-vector only)."
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending (explicitly omitted per request)",
+  "style_mode": "flat_vector_default",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "approval_mode": "automatic"
+}
