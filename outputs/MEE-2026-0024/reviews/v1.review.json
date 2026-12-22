@@ -1,0 +1,30 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0024",
+    "reviewed_asset": "outputs/MEE-2026-0024/raw/banner-landscape-v1.png",
+    "prompt_version": "v1",
+    "overall_status": "pass",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 10,
+      "message_clarity": 10,
+      "illustration_quality": 10,
+      "text_accuracy": 10,
+      "technical_quality": 9
+    },
+    "dimension_notes": {
+      "brand_compliance": "Exact Meelte five-token palette (warm orange, deep purple, soft lavender, dark charcoal, white) with orange and purple dominant. Strictly 2D flat-vector illustration matching brand/references/canonical-style-example.jpg; zero photorealism, 3D, or stock look.",
+      "composition_quality": "16:9 landscape layout with single focal point on the centered shopkeeper holding a smartphone over a blank menu card beside a pastry and jar display tray, generous clean soft lavender margins (~23% top, ~16% bottom, ~27% left/right), well inside 4% safe margins with nothing cropped.",
+      "message_clarity": "Friendly Indian shopkeeper behind a tidy counter preparing a display with a smartphone and blank menu card against neat simplified shelves reads clearly in under three seconds.",
+      "illustration_quality": "Crisp 2D vector outlines, ~1:5.5 head-to-body proportions, expressive simplified face, natural simplified hands gripping the smartphone, clean pastry/jar shapes, and subtle single-direction shadows.",
+      "text_accuracy": "Zero text overlays, zero gibberish price tags, zero numbers, zero floating graphics, zero fake app UI, and zero logos as requested.",
+      "technical_quality": "Generated natively at 1344x756 (exact 16:9, saved as outputs/MEE-2026-0024/raw/banner-landscape-v1.png) and deterministically resized 1.43x to 1920x1080 PNG (1547.1 KB, under 5 MB)."
+    },
+    "issues": [],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "All brand, composition, illustration, text, and technical checks passed on v1."
+    }
+  }
+}

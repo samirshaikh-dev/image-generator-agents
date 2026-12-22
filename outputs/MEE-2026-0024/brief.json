@@ -1,0 +1,49 @@
+{
+  "request_id": "MEE-2026-0024",
+  "objective": "Illustrate a friendly Indian shopkeeper behind a tidy retail shop or bakery counter holding a smartphone over a blank printed menu or product display while preparing an in-store display, with neat simplified shelves behind (no floating graphics, no text, no logos).",
+  "audience": "local independent retail shop and bakery owners",
+  "platform": "Web / OpenGraph landscape banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "pixels": [1920, 1080],
+  "target_specs_note": "User requested 16:9 (1200x630 OpenGraph recommended, JPG/PNG/WEBP under 5 MB); generated at native 16:9 banner-landscape (1920x1080 PNG under 5 MB).",
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "friendly Indian shopkeeper behind a tidy boutique or bakery counter",
+    "holding a smartphone over a blank printed menu card and neat product display",
+    "neatly arranged simplified shelves behind the counter",
+    "warm approachable atmosphere using Meelte orange and purple palette",
+    "clean soft lavender negative space with no floating graphics, no text, and no logos"
+  ],
+  "must_avoid": [
+    "photorealism",
+    "realistic photography",
+    "3D render",
+    "stock photo look",
+    "skeuomorphism",
+    "floating graphics",
+    "text overlays",
+    "fake app interface",
+    "price tags with gibberish text",
+    "logos",
+    "watermarks",
+    "distorted hands",
+    "neon glow",
+    "blurry",
+    "cluttered background"
+  ],
+  "normalization_overrides": [
+    "Stripped 'Editorial lifestyle photography', 'warm, brightly lit', 'softly blurred in the background', 'natural daylight', 'authentic documentary feel', 'photorealistic', 'colourful' (constrained to Meelte's five brand colour tokens), and negative 'cartoon' per pipeline.md §0 Rule 8 & §1 Prompt Normalization Rule (strictly 2D flat-vector only matching brand/references/canonical-style-example.jpg)."
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending (explicitly omitted per request)",
+  "style_mode": "flat_vector_default",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "approval_mode": "automatic"
+}

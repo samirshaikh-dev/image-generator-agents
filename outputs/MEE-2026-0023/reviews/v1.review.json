@@ -1,0 +1,40 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0023",
+    "reviewed_asset": "outputs/MEE-2026-0023/raw/banner-landscape-v1.png",
+    "prompt_version": "v1",
+    "overall_status": "pass_with_notes",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 9,
+      "message_clarity": 10,
+      "illustration_quality": 10,
+      "text_accuracy": 10,
+      "technical_quality": 9
+    },
+    "dimension_notes": {
+      "brand_compliance": "Exact Meelte five-token palette (warm orange, deep purple, soft lavender, dark charcoal, white) with orange and purple dominant. Strictly 2D flat-vector illustration matching brand/references/canonical-style-example.jpg; zero photorealism, 3D, or stock look.",
+      "composition_quality": "16:9 landscape layout with single focal point on the centered smartphone between the shopkeeper and customer, generous soft lavender side margins, and >4% safe margins on all four sides. Top arch tip reaches ~11% height and counter base reaches ~92% height, which works cleanly for a text-free hero/OpenGraph illustration.",
+      "message_clarity": "Friendly Indian shopkeeper behind counter and smiling young customer looking together at a smartphone in front of neatly arranged simplified shelves communicates the scene in under three seconds.",
+      "illustration_quality": "Consistent 2D flat-vector outlines, head-to-body ~1:5.5 proportions, expressive simplified faces, clean hands gripping the phone and resting on the counter, simplified jar/box shelves, and subtle single-direction shadows.",
+      "text_accuracy": "Zero text overlays, zero floating graphics, zero fake app UI, and zero logos as requested.",
+      "technical_quality": "Generated natively at 1344x756 (exact 16:9, saved as outputs/MEE-2026-0023/raw/banner-landscape-v1.png) and deterministically resized 1.43x to 1920x1080 PNG (1983.4 KB, under 5 MB)."
+    },
+    "issues": [
+      {
+        "id": "Q1",
+        "dimension": "composition_quality",
+        "severity": "minor",
+        "description": "The central shelf arch extends to ~11% from the top edge and the counter base reaches ~92% height, which would leave less than the standard 30%/15% header/footer bands if text overlays were added later, though all elements remain well inside the 4% safe margins for this no-text creative.",
+        "location": "top-center arch tip and bottom-center counter base",
+        "fix_type": "accept",
+        "owner": null
+      }
+    ],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "Zero critical or major issues; one minor composition note accepted for this text-free creative."
+    }
+  }
+}

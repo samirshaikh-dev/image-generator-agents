@@ -1,0 +1,31 @@
+{
+  "request_id": "MEE-2026-0024",
+  "asset_reference": "outputs/MEE-2026-0024/final/MEE-2026-0024_banner-landscape_1920x1080_v1_final.png",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "dimensions": { "width": 1920, "height": 1080 },
+  "file_format": "png",
+  "colour_profile": "sRGB",
+  "file_size_kb": 1547.1,
+  "sha256": "cd2a10af9de32e316cf97f3dd02138bb74b46ef46e929770c47cf9d0982197db",
+  "final_status": "delivered",
+  "revision_number": 1,
+  "source_generation": "outputs/MEE-2026-0024/raw/banner-landscape-v1.png",
+  "source_artifact": "C:\\Users\\sufiy\\.gemini\\antigravity\\brain\\42fbd151-331d-4db0-9b26-901838aa6798\\mee_2026_0024_v2_1797855346178.jpg",
+  "prompt_version": "v1",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "model": "nano-banana",
+  "qa_verdict": "pass",
+  "text_overlays": [],
+  "logo": {
+    "status": "pending (explicitly omitted per request)",
+    "variant": null,
+    "box_pct": null
+  },
+  "known_limitations": [
+    "Photorealistic/editorial-photography directives in the user prompt ('Editorial lifestyle photography', 'natural daylight', 'authentic documentary feel', 'photorealistic', 'softly blurred in the background') and negative 'cartoon' were overridden and normalized to Meelte's mandatory 2D flat-vector illustration style per pipeline.md §0 Rule 8 and §1.",
+    "Exported at exact banner-landscape 16:9 dimensions (1920x1080 PNG, 1547.1 KB) rather than 1200x630 (1.905:1) to satisfy the 16:9 aspect ratio and brand format table without cropping.",
+    "Source image was generated at 1344x756 (exact 16:9) and upscaled 1.43x deterministically using HighQualityBicubic to 1920x1080."
+  ],
+  "delivered_at": "2026-12-21T12:17:00Z"
+}
