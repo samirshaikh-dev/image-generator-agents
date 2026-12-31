@@ -1,0 +1,49 @@
+{
+  "request_id": "MEE-2026-0026",
+  "objective": "Illustrate two smiling young Indian friends standing outside a neighbourhood cafe and shop in the evening looking together at a blank-screen smartphone, with a simplified striped awning and subtle flat-vector string lights (no floating graphics, no text, no logos, no fake app interface).",
+  "audience": "young local shoppers and social diners discovering neighbourhood cafes and shops",
+  "platform": "Web / OpenGraph landscape banner",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "pixels": [1920, 1080],
+  "target_specs_note": "User requested 16:9 aspect ratio; generated at native 16:9 banner-landscape (1920x1080 PNG under 5 MB).",
+  "headline": null,
+  "supporting_copy": null,
+  "call_to_action": null,
+  "must_include": [
+    "two smiling young Indian friends standing side by side outside a neighbourhood cafe and shop",
+    "looking together at a smartphone with a clean blank screen",
+    "simplified cafe-and-shop entrance with striped awning and simple festive string lights",
+    "clean soft lavender negative space with no floating graphics, no text, no fake app interface, and no logos"
+  ],
+  "must_avoid": [
+    "photorealism",
+    "realistic photography",
+    "3D render",
+    "stock photo look",
+    "skeuomorphism",
+    "floating graphics",
+    "text overlays",
+    "fake app interface",
+    "gibberish text",
+    "logos",
+    "watermarks",
+    "distorted hands",
+    "fireworks",
+    "neon glow",
+    "blurry",
+    "cluttered background"
+  ],
+  "normalization_overrides": [
+    "Stripped 'Editorial lifestyle photography', 'warmly lit', 'in the softly blurred background', 'authentic documentary feel', 'natural warm tones', and negative 'cartoon' per pipeline.md §0 Rule 8 & §1 Prompt Normalization Rule (strictly 2D flat-vector only matching brand/references/canonical-style-example.jpg, constrained to Meelte's five colour tokens)."
+  ],
+  "text_mode": "overlay_after_generation",
+  "reference_assets": [
+    "brand/references/canonical-style-example.jpg"
+  ],
+  "logo_asset": null,
+  "logo_status": "pending (explicitly omitted per request)",
+  "style_mode": "flat_vector_default",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "approval_mode": "automatic"
+}

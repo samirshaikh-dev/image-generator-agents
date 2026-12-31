@@ -1,0 +1,32 @@
+{
+  "request_id": "MEE-2026-0025",
+  "asset_reference": "outputs/MEE-2026-0025/final/MEE-2026-0025_banner-landscape_1920x1080_v1_final.png",
+  "format_id": "banner-landscape",
+  "aspect_ratio": "16:9",
+  "dimensions": { "width": 1920, "height": 1080 },
+  "file_format": "png",
+  "colour_profile": "sRGB",
+  "file_size_kb": 1703.4,
+  "sha256": "7726b415ff38e098c3007cebf4c78c7d7477b9adbc731d2988fc95796952f67b",
+  "final_status": "delivered",
+  "revision_number": 1,
+  "source_generation": "outputs/MEE-2026-0025/raw/banner-landscape-v1.png",
+  "source_artifact": "C:\\Users\\sufiy\\.gemini\\antigravity\\brain\\42fbd151-331d-4db0-9b26-901838aa6798\\mee_2026_0025_shopper_outside_shop_1797947141198.jpg",
+  "prompt_version": "v1",
+  "style_lock_id": "meelte-flat-vector-v1",
+  "model": "nano-banana",
+  "qa_verdict": "pass_with_notes",
+  "text_overlays": [],
+  "logo": {
+    "status": "pending (explicitly omitted per request)",
+    "variant": null,
+    "box_pct": null
+  },
+  "known_limitations": [
+    "Photorealistic/editorial-photography directives in the user prompt ('Editorial lifestyle photography', 'warm natural daylight', 'shopfront and products softly blurred in the background', 'authentic documentary feel') and negative 'cartoon' were overridden and normalized to Meelte's mandatory 2D flat-vector illustration style per pipeline.md §0 Rule 8 and §1.",
+    "Exported at exact banner-landscape 16:9 dimensions (1920x1080 PNG, 1703.4 KB) rather than 1200x630 (1.905:1) to satisfy the 16:9 aspect ratio and brand format table without cropping.",
+    "Source image was generated at 1344x756 (exact 16:9) and upscaled 1.43x deterministically using HighQualityBicubic to 1920x1080.",
+    "Shopfront roofline (~12% from top) and pavement (~8% from bottom) exceed standard 30%/15% header/footer overlay bands; accepted as minor since no text or logo overlays are requested."
+  ],
+  "delivered_at": "2026-12-22T13:47:00Z"
+}

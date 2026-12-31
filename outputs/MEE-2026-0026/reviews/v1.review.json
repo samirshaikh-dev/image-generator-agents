@@ -1,0 +1,40 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0026",
+    "reviewed_asset": "outputs/MEE-2026-0026/raw/banner-landscape-v1.png",
+    "prompt_version": "v1",
+    "overall_status": "pass_with_notes",
+    "scores": {
+      "brand_compliance": 10,
+      "composition_quality": 9,
+      "message_clarity": 10,
+      "illustration_quality": 10,
+      "text_accuracy": 10,
+      "technical_quality": 9
+    },
+    "dimension_notes": {
+      "brand_compliance": "Exact Meelte five-token palette (warm orange, deep purple, soft lavender, dark charcoal, white) with orange and purple dominant. Strictly 2D flat-vector illustration matching brand/references/canonical-style-example.jpg; zero photorealism, 3D, neon glow, or stock look.",
+      "composition_quality": "16:9 landscape layout with single focal point on the two friends looking together at the smartphone beside the cafe-and-shop entrance with subtle festive string lights, generous left/right/top soft lavender negative space (~23% top, ~7% bottom, >22% sides), and >4% safe margins on all four sides.",
+      "message_clarity": "Two smiling young Indian friends checking a smartphone outside a festive neighbourhood cafe/shop communicates the evening outing plan clearly in under three seconds.",
+      "illustration_quality": "Crisp 2D vector outlines, ~1:5.5 head-to-body proportions, expressive simplified faces, anatomically clean simplified hands, clean awning and string-light shapes, and subtle single-direction shadows.",
+      "text_accuracy": "Zero text overlays, zero signboard lettering, zero gibberish text, zero floating graphics, zero fake app interface, zero fireworks, and zero logos as requested.",
+      "technical_quality": "Generated natively at 1344x756 (exact 16:9, saved as outputs/MEE-2026-0026/raw/banner-landscape-v1.png) and deterministically resized 1.43x to 1920x1080 PNG (1763.5 KB, under 5 MB)."
+    },
+    "issues": [
+      {
+        "id": "Q1",
+        "dimension": "composition_quality",
+        "severity": "minor",
+        "description": "Foreground footwear and pavement shadow reach ~93% height (~7% bottom margin), which leaves less than the standard 15% footer overlay band if bottom text were added later, though all elements sit well inside the 4% safe margins for this text-free creative.",
+        "location": "bottom-center pavement and footwear",
+        "fix_type": "accept",
+        "owner": null
+      }
+    ],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "Zero critical or major issues; one minor composition note accepted for this text-free creative."
+    }
+  }
+}

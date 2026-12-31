@@ -1,0 +1,40 @@
+{
+  "quality_review": {
+    "request_id": "MEE-2026-0025",
+    "reviewed_asset": "outputs/MEE-2026-0025/raw/banner-landscape-v1.png",
+    "prompt_version": "v1",
+    "overall_status": "pass_with_notes",
+    "scores": {
+      "brand_compliance": 9,
+      "composition_quality": 9,
+      "message_clarity": 10,
+      "illustration_quality": 10,
+      "text_accuracy": 10,
+      "technical_quality": 9
+    },
+    "dimension_notes": {
+      "brand_compliance": "Warm orange and deep purple read clearly as the dominant pair (kurta, striped awning, open door, display pouches/jars) over a clean soft lavender backdrop with dark charcoal outlines and white highlights. Strictly 2D flat-vector illustration closely matching brand/references/canonical-style-example.jpg; zero photorealism, 3D, or stock look.",
+      "composition_quality": "16:9 landscape layout with single focal point on the smiling shopper checking her smartphone outside the shop entrance, generous left/right soft lavender negative space, and >4% safe margins on all four sides (~12% top, ~8% bottom). Nothing clipped at the edges.",
+      "message_clarity": "Shopper standing on the pavement outside a small neighbourhood shop checking a smartphone before walking in reads clearly in under three seconds.",
+      "illustration_quality": "Crisp 2D vector outlines, ~1:5.5 head-to-body proportions, expressive simplified face, anatomically clean hands and sandals consistent with canonical-style-example.jpg, simplified shopfront jars/pastries, and subtle single-direction shadows.",
+      "text_accuracy": "Zero text overlays, zero signboard lettering, zero gibberish text, zero floating graphics, zero fake app interface, and zero logos as requested.",
+      "technical_quality": "Generated natively at 1344x756 (exact 16:9, saved as outputs/MEE-2026-0025/raw/banner-landscape-v1.png) and deterministically resized 1.43x to 1920x1080 PNG (1703.4 KB, under 5 MB)."
+    },
+    "issues": [
+      {
+        "id": "Q1",
+        "dimension": "composition_quality",
+        "severity": "minor",
+        "description": "Shopfront roofline reaches ~12% from the top edge and pavement shadow reaches ~8% from the bottom edge, which leaves less than standard 30%/15% header/footer overlay bands if text were added later, though all elements sit well inside the 4% safe margins for this text-free creative.",
+        "location": "top-right shopfront roofline and bottom-center pavement",
+        "fix_type": "accept",
+        "owner": null
+      }
+    ],
+    "retry_recommendation": {
+      "retry": false,
+      "max_retries": 2,
+      "reason": "Zero critical or major issues; one minor composition note accepted for this text-free creative. (Note: a voluntary refinement pass attempted by image-generator hit HTTP 503 UNAVAILABLE capacity error, so v1 is retained and passes QA.)"
+    }
+  }
+}
